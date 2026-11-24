@@ -5008,5 +5008,35 @@
     "pushed_on": "2026-11-22",
     "bucket": "top_ranked",
     "title": "Dream-VL & Dream-VLA: Open Vision-Language and Vision-Language-Action Models with Diffusion Language Model Backbone"
+  },
+  {
+    "paper_id": "arxiv:2611.30636",
+    "pushed_on": "2026-11-24",
+    "bucket": "top_ranked",
+    "title": "ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance"
+  },
+  {
+    "paper_id": "arxiv:2611.29483",
+    "pushed_on": "2026-11-24",
+    "bucket": "top_ranked",
+    "title": "Representation Alignment Is Only as Good as the Teacher's Behavioral Structure"
+  },
+  {
+    "paper_id": "8123535ef940183b9b7b5d29689ae7f1f4f77d56",
+    "pushed_on": "2026-11-24",
+    "bucket": "top_ranked",
+    "title": "JEPA Policy: Diffusion-Free Imitation Learning via Paired Action and Future Representation Prediction"
+  },
+  {
+    "paper_id": "arxiv:2611.30714",
+    "pushed_on": "2026-11-24",
+    "bucket": "top_ranked",
+    "title": "LiveAudio: From Bidirectional to Autoregressive Diffusion for Real-Time Streaming Video-to-Audio Generation"
+  },
+  {
+    "paper_id": "6702e00961521ae61b4257164a523640aecbed1d",
+    "pushed_on": "2026-11-24",
+    "bucket": "top_ranked",
+    "title": "What Makes World Action Models Generalize? An Empirical Study of Test-Time Future Modeling"
   }
 ]
