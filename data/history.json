@@ -5068,5 +5068,35 @@
     "pushed_on": "2026-11-25",
     "bucket": "top_ranked",
     "title": "FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via Neural Action Tokenization"
+  },
+  {
+    "paper_id": "c518a8e336d736de1cfa06384eccaf35715f820c",
+    "pushed_on": "2026-11-26",
+    "bucket": "top_ranked",
+    "title": "ODE Policy: Robot Learning via Action Dynamics, Not Actions"
+  },
+  {
+    "paper_id": "arxiv:2611.33963",
+    "pushed_on": "2026-11-26",
+    "bucket": "top_ranked",
+    "title": "Targeted Adaptation of World-Action Models via Interaction and Motion Heads"
+  },
+  {
+    "paper_id": "arxiv:2611.33390",
+    "pushed_on": "2026-11-26",
+    "bucket": "top_ranked",
+    "title": "RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints"
+  },
+  {
+    "paper_id": "f6b686ed73cfee48b37434753afcdfc231c44bd5",
+    "pushed_on": "2026-11-26",
+    "bucket": "top_ranked",
+    "title": "Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning"
+  },
+  {
+    "paper_id": "abf45fcd808315d6b70a0e627fd7e6e393c7a7c4",
+    "pushed_on": "2026-11-26",
+    "bucket": "top_ranked",
+    "title": "HAF-VLA: Hierarchical Action Flow Framework for Humanoid Vision-Language-Action Control"
   }
 ]
