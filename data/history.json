@@ -5098,5 +5098,35 @@
     "pushed_on": "2026-11-26",
     "bucket": "top_ranked",
     "title": "HAF-VLA: Hierarchical Action Flow Framework for Humanoid Vision-Language-Action Control"
+  },
+  {
+    "paper_id": "39fc6702bf267abfd08eed129b988c9e4fa16ae9",
+    "pushed_on": "2026-11-27",
+    "bucket": "top_ranked",
+    "title": "Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test"
+  },
+  {
+    "paper_id": "9ab4741a31e9338ebfb01451b8a02e864258c8c3",
+    "pushed_on": "2026-11-27",
+    "bucket": "top_ranked",
+    "title": "Sparse Diffusion Policy: A Sparse, Reusable, and Flexible Policy for Robot Learning"
+  },
+  {
+    "paper_id": "a9c7de63702647224f7c8540f71747510f29336c",
+    "pushed_on": "2026-11-27",
+    "bucket": "top_ranked",
+    "title": "SnapFlow: One-Step Action Generation for Flow-Matching VLAs via Progressive Self-Distillation"
+  },
+  {
+    "paper_id": "arxiv:2611.06918",
+    "pushed_on": "2026-11-27",
+    "bucket": "top_ranked",
+    "title": "From Pixels to Actions - Towards Native Vision-Language-Action Policies"
+  },
+  {
+    "paper_id": "arxiv:2611.08449",
+    "pushed_on": "2026-11-27",
+    "bucket": "top_ranked",
+    "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding"
   }
 ]
