@@ -5128,5 +5128,35 @@
     "pushed_on": "2026-11-27",
     "bucket": "top_ranked",
     "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding"
+  },
+  {
+    "paper_id": "arxiv:2611.10410",
+    "pushed_on": "2026-11-28",
+    "bucket": "top_ranked",
+    "title": "SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity"
+  },
+  {
+    "paper_id": "arxiv:2611.28732",
+    "pushed_on": "2026-11-28",
+    "bucket": "top_ranked",
+    "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts"
+  },
+  {
+    "paper_id": "arxiv:2611.27166",
+    "pushed_on": "2026-11-28",
+    "bucket": "top_ranked",
+    "title": "Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation"
+  },
+  {
+    "paper_id": "arxiv:2611.31588",
+    "pushed_on": "2026-11-28",
+    "bucket": "top_ranked",
+    "title": "One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning"
+  },
+  {
+    "paper_id": "arxiv:2611.34936",
+    "pushed_on": "2026-11-28",
+    "bucket": "top_ranked",
+    "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses"
   }
 ]
