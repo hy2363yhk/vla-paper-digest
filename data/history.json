@@ -5158,5 +5158,35 @@
     "pushed_on": "2026-11-28",
     "bucket": "top_ranked",
     "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses"
+  },
+  {
+    "paper_id": "dd1da75935c249ae41e6d87a0a1fd3a53fa862a7",
+    "pushed_on": "2026-11-29",
+    "bucket": "top_ranked",
+    "title": "Robo-DM: Data Management for Large Robot Datasets"
+  },
+  {
+    "paper_id": "openreview:xaYlO03tIk",
+    "pushed_on": "2026-11-29",
+    "bucket": "top_ranked",
+    "title": "Stem-OB: Generalizable Visual Imitation Learning with Stem-Like Convergent Observation through Diffusion Inversion"
+  },
+  {
+    "paper_id": "openreview:ujBrsQm6Zu",
+    "pushed_on": "2026-11-29",
+    "bucket": "top_ranked",
+    "title": "NFT: Bridging Supervised Learning and Reinforcement Learning in Math Reasoning"
+  },
+  {
+    "paper_id": "e8233956e9ec96fa42aa699b0213eb73818dd938",
+    "pushed_on": "2026-11-29",
+    "bucket": "top_ranked",
+    "title": "Self-Guided Action Diffusion"
+  },
+  {
+    "paper_id": "openreview:tWMfhoP3as",
+    "pushed_on": "2026-11-29",
+    "bucket": "top_ranked",
+    "title": "OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning"
   }
 ]
