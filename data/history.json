@@ -5218,5 +5218,35 @@
     "pushed_on": "2026-11-30",
     "bucket": "top_ranked",
     "title": "WholeBodyVLA: Towards Unified Latent VLA for Whole-body Loco-manipulation Control"
+  },
+  {
+    "paper_id": "arxiv:2611.39194",
+    "pushed_on": "2026-12-01",
+    "bucket": "top_ranked",
+    "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video"
+  },
+  {
+    "paper_id": "arxiv:2611.38281",
+    "pushed_on": "2026-12-01",
+    "bucket": "top_ranked",
+    "title": "Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions"
+  },
+  {
+    "paper_id": "arxiv:2611.39249",
+    "pushed_on": "2026-12-01",
+    "bucket": "top_ranked",
+    "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction"
+  },
+  {
+    "paper_id": "arxiv:2611.38518",
+    "pushed_on": "2026-12-01",
+    "bucket": "top_ranked",
+    "title": "Vision Pretraining for Efficient Online Reinforcement Learning"
+  },
+  {
+    "paper_id": "arxiv:2611.40617",
+    "pushed_on": "2026-12-01",
+    "bucket": "top_ranked",
+    "title": "Gravis: Embodied-Native Pretraining for Generalizable World Action Models"
   }
 ]
