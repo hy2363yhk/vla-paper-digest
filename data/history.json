@@ -5248,5 +5248,35 @@
     "pushed_on": "2026-12-01",
     "bucket": "top_ranked",
     "title": "Gravis: Embodied-Native Pretraining for Generalizable World Action Models"
+  },
+  {
+    "paper_id": "57a6460132a3848d69116546097f6b571a184e77",
+    "pushed_on": "2026-12-02",
+    "bucket": "top_ranked",
+    "title": "FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity"
+  },
+  {
+    "paper_id": "arxiv:2611.39251",
+    "pushed_on": "2026-12-02",
+    "bucket": "top_ranked",
+    "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World"
+  },
+  {
+    "paper_id": "e900d88f65577c07badd12fca64cdb8b87b9ee7a",
+    "pushed_on": "2026-12-02",
+    "bucket": "top_ranked",
+    "title": "Going with the Flow: Koopman Behavioral Models as Pseudo Planners for Visuo-Motor Dexterity"
+  },
+  {
+    "paper_id": "arxiv:2611.39809",
+    "pushed_on": "2026-12-02",
+    "bucket": "top_ranked",
+    "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds"
+  },
+  {
+    "paper_id": "9233e5598420b96b14e320049a41076b28d0f340",
+    "pushed_on": "2026-12-02",
+    "bucket": "top_ranked",
+    "title": "Commit While Futures Agree: Consequence-Aware Adaptive Action Chunking for Robot Manipulation"
   }
 ]
