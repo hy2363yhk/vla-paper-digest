@@ -5278,5 +5278,35 @@
     "pushed_on": "2026-12-02",
     "bucket": "top_ranked",
     "title": "Commit While Futures Agree: Consequence-Aware Adaptive Action Chunking for Robot Manipulation"
+  },
+  {
+    "paper_id": "arxiv:2612.03534",
+    "pushed_on": "2026-12-04",
+    "bucket": "top_ranked",
+    "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning"
+  },
+  {
+    "paper_id": "arxiv:2612.04135",
+    "pushed_on": "2026-12-04",
+    "bucket": "top_ranked",
+    "title": "Behavioral Hijacking of World Models"
+  },
+  {
+    "paper_id": "arxiv:2612.03153",
+    "pushed_on": "2026-12-04",
+    "bucket": "top_ranked",
+    "title": "BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments"
+  },
+  {
+    "paper_id": "arxiv:2612.04362",
+    "pushed_on": "2026-12-04",
+    "bucket": "top_ranked",
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments"
+  },
+  {
+    "paper_id": "arxiv:2611.40248",
+    "pushed_on": "2026-12-04",
+    "bucket": "top_ranked",
+    "title": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking"
   }
 ]
