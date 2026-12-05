@@ -5308,5 +5308,35 @@
     "pushed_on": "2026-12-04",
     "bucket": "top_ranked",
     "title": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking"
+  },
+  {
+    "paper_id": "arxiv:2612.06252",
+    "pushed_on": "2026-12-05",
+    "bucket": "top_ranked",
+    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates"
+  },
+  {
+    "paper_id": "arxiv:2611.36849",
+    "pushed_on": "2026-12-05",
+    "bucket": "top_ranked",
+    "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence"
+  },
+  {
+    "paper_id": "arxiv:2611.37297",
+    "pushed_on": "2026-12-05",
+    "bucket": "top_ranked",
+    "title": "FIDO the Robot Dog: Learning Dynamics Models via In-the-Wild Fetch"
+  },
+  {
+    "paper_id": "arxiv:2611.36786",
+    "pushed_on": "2026-12-05",
+    "bucket": "top_ranked",
+    "title": "How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies"
+  },
+  {
+    "paper_id": "arxiv:2611.39431",
+    "pushed_on": "2026-12-05",
+    "bucket": "top_ranked",
+    "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving"
   }
 ]
