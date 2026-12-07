@@ -5338,5 +5338,35 @@
     "pushed_on": "2026-12-05",
     "bucket": "top_ranked",
     "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving"
+  },
+  {
+    "paper_id": "arxiv:2612.07934",
+    "pushed_on": "2026-12-07",
+    "bucket": "top_ranked",
+    "title": "Cléo: From Robot-Use To Robot-Dev Agents"
+  },
+  {
+    "paper_id": "72411a805a7340cac065a29e6b01961d9c71f899",
+    "pushed_on": "2026-12-07",
+    "bucket": "top_ranked",
+    "title": "X-Fly: Learning to Reach and Stop in Full-Chunk Aerial Vision-Language Navigation"
+  },
+  {
+    "paper_id": "1a49991c0cea0b2668d605b0d170b5ebd44e3946",
+    "pushed_on": "2026-12-07",
+    "bucket": "top_ranked",
+    "title": "Video Prediction Policy 2: Predict Better, Act Better"
+  },
+  {
+    "paper_id": "arxiv:2612.01356",
+    "pushed_on": "2026-12-07",
+    "bucket": "top_ranked",
+    "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts"
+  },
+  {
+    "paper_id": "arxiv:2612.04415",
+    "pushed_on": "2026-12-07",
+    "bucket": "top_ranked",
+    "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning"
   }
 ]
