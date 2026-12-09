@@ -5368,5 +5368,35 @@
     "pushed_on": "2026-12-07",
     "bucket": "top_ranked",
     "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning"
+  },
+  {
+    "paper_id": "70b35280db44e100a52911780b21f5d53e891e3c",
+    "pushed_on": "2026-12-09",
+    "bucket": "top_ranked",
+    "title": "Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation"
+  },
+  {
+    "paper_id": "079399faf289ab91b37758c3275f71ecb2d99828",
+    "pushed_on": "2026-12-09",
+    "bucket": "top_ranked",
+    "title": "MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack"
+  },
+  {
+    "paper_id": "arxiv:2612.13002",
+    "pushed_on": "2026-12-09",
+    "bucket": "top_ranked",
+    "title": "PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience"
+  },
+  {
+    "paper_id": "arxiv:2612.09718",
+    "pushed_on": "2026-12-09",
+    "bucket": "top_ranked",
+    "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data"
+  },
+  {
+    "paper_id": "arxiv:2612.13645",
+    "pushed_on": "2026-12-09",
+    "bucket": "top_ranked",
+    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models"
   }
 ]
