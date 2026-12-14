@@ -5398,5 +5398,35 @@
     "pushed_on": "2026-12-09",
     "bucket": "top_ranked",
     "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models"
+  },
+  {
+    "paper_id": "arxiv:2612.14443",
+    "pushed_on": "2026-12-14",
+    "bucket": "top_ranked",
+    "title": "Dynamics-Supervised Continuous Action Learning"
+  },
+  {
+    "paper_id": "c5998e7e035572cc942c29219fdd5c3cbc78e385",
+    "pushed_on": "2026-12-14",
+    "bucket": "top_ranked",
+    "title": "ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers"
+  },
+  {
+    "paper_id": "arxiv:2612.13513",
+    "pushed_on": "2026-12-14",
+    "bucket": "top_ranked",
+    "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience"
+  },
+  {
+    "paper_id": "arxiv:2612.10550",
+    "pushed_on": "2026-12-14",
+    "bucket": "top_ranked",
+    "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove"
+  },
+  {
+    "paper_id": "arxiv:2612.16126",
+    "pushed_on": "2026-12-14",
+    "bucket": "top_ranked",
+    "title": "Live Imitation: Robot Learning in Minutes"
   }
 ]
