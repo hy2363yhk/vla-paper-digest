@@ -5428,5 +5428,35 @@
     "pushed_on": "2026-12-14",
     "bucket": "top_ranked",
     "title": "Live Imitation: Robot Learning in Minutes"
+  },
+  {
+    "paper_id": "a96e142995e9de17176eb6f46aeeb2dee523eb95",
+    "pushed_on": "2026-12-15",
+    "bucket": "top_ranked",
+    "title": "ForkCast: Predictive Recovery for Vision-Language-Action Policies via Counterfactual Futures"
+  },
+  {
+    "paper_id": "arxiv:2612.17795",
+    "pushed_on": "2026-12-15",
+    "bucket": "top_ranked",
+    "title": "Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer"
+  },
+  {
+    "paper_id": "arxiv:2612.10315",
+    "pushed_on": "2026-12-15",
+    "bucket": "top_ranked",
+    "title": "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments"
+  },
+  {
+    "paper_id": "arxiv:2612.09814",
+    "pushed_on": "2026-12-15",
+    "bucket": "top_ranked",
+    "title": "BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models"
+  },
+  {
+    "paper_id": "arxiv:2612.16972",
+    "pushed_on": "2026-12-15",
+    "bucket": "top_ranked",
+    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models"
   }
 ]
