@@ -5458,5 +5458,35 @@
     "pushed_on": "2026-12-15",
     "bucket": "top_ranked",
     "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models"
+  },
+  {
+    "paper_id": "ca14dff5f1fcfa478c63eaad3320acbb2c115885",
+    "pushed_on": "2026-12-16",
+    "bucket": "top_ranked",
+    "title": "Predict in Chunks, Revise in Spans: History-conditioned Action Regeneration for Robotic Manipulation"
+  },
+  {
+    "paper_id": "arxiv:2612.23888",
+    "pushed_on": "2026-12-16",
+    "bucket": "top_ranked",
+    "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real"
+  },
+  {
+    "paper_id": "arxiv:2612.09232",
+    "pushed_on": "2026-12-16",
+    "bucket": "top_ranked",
+    "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller"
+  },
+  {
+    "paper_id": "arxiv:2612.13865",
+    "pushed_on": "2026-12-16",
+    "bucket": "top_ranked",
+    "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies"
+  },
+  {
+    "paper_id": "arxiv:2612.19798",
+    "pushed_on": "2026-12-16",
+    "bucket": "top_ranked",
+    "title": "Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies"
   }
 ]
