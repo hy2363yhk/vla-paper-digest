@@ -5518,5 +5518,35 @@
     "pushed_on": "2026-12-17",
     "bucket": "top_ranked",
     "title": "Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models"
+  },
+  {
+    "paper_id": "arxiv:2612.27404",
+    "pushed_on": "2026-12-18",
+    "bucket": "top_ranked",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+  },
+  {
+    "paper_id": "arxiv:2612.29411",
+    "pushed_on": "2026-12-18",
+    "bucket": "top_ranked",
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation"
+  },
+  {
+    "paper_id": "2849411a730ba034d35b1bc1e51ff29529d933f3",
+    "pushed_on": "2026-12-18",
+    "bucket": "top_ranked",
+    "title": "G0.7: Scaling Up a Fast World Action Model with Long Context"
+  },
+  {
+    "paper_id": "3e7b1e585c2d829065c3d2ffcdf509e3c68cf368",
+    "pushed_on": "2026-12-18",
+    "bucket": "top_ranked",
+    "title": "DualWAM: Dual-System World Action Models for Asynchronous Global Planning and Local Refinement"
+  },
+  {
+    "paper_id": "da4e2551282d9787e4c6cf9eb5c0d82487118a08",
+    "pushed_on": "2026-12-18",
+    "bucket": "top_ranked",
+    "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation"
   }
 ]
