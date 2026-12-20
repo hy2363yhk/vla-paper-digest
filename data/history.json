@@ -5548,5 +5548,35 @@
     "pushed_on": "2026-12-18",
     "bucket": "top_ranked",
     "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation"
+  },
+  {
+    "paper_id": "arxiv:2612.24999",
+    "pushed_on": "2026-12-20",
+    "bucket": "top_ranked",
+    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future"
+  },
+  {
+    "paper_id": "arxiv:2612.04585",
+    "pushed_on": "2026-12-20",
+    "bucket": "top_ranked",
+    "title": "Probing Pretrained Image Generators for Universal Vision Tasks"
+  },
+  {
+    "paper_id": "arxiv:2612.04681",
+    "pushed_on": "2026-12-20",
+    "bucket": "top_ranked",
+    "title": "Remembering Faces for Long-Range Human Tracking"
+  },
+  {
+    "paper_id": "arxiv:2612.03329",
+    "pushed_on": "2026-12-20",
+    "bucket": "top_ranked",
+    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research"
+  },
+  {
+    "paper_id": "arxiv:2612.07444",
+    "pushed_on": "2026-12-20",
+    "bucket": "top_ranked",
+    "title": "Building New York City with Agents"
   }
 ]
