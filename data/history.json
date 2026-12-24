@@ -5638,5 +5638,35 @@
     "pushed_on": "2026-12-22",
     "bucket": "top_ranked",
     "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning"
+  },
+  {
+    "paper_id": "arxiv:2612.39768",
+    "pushed_on": "2026-12-24",
+    "bucket": "top_ranked",
+    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
+  },
+  {
+    "paper_id": "639b717014299eeb9359c965f4096c3045731bd9",
+    "pushed_on": "2026-12-24",
+    "bucket": "top_ranked",
+    "title": "Real-Time VLAs with World Model Foresight"
+  },
+  {
+    "paper_id": "arxiv:2612.17324",
+    "pushed_on": "2026-12-24",
+    "bucket": "top_ranked",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
+  },
+  {
+    "paper_id": "arxiv:2612.23368",
+    "pushed_on": "2026-12-24",
+    "bucket": "top_ranked",
+    "title": "What Does an LLM Know about a Corgi? Discovering Interpretable Visual Properties through Self-Guided Counterexample Reasoning"
+  },
+  {
+    "paper_id": "arxiv:2612.29267",
+    "pushed_on": "2026-12-24",
+    "bucket": "top_ranked",
+    "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models"
   }
 ]
