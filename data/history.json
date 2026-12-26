@@ -5698,5 +5698,35 @@
     "pushed_on": "2026-12-25",
     "bucket": "top_ranked",
     "title": "Contact Compensates for Occlusion: Adapting Pose Trackers with Contacts"
+  },
+  {
+    "paper_id": "3a7a0ce05e0a85efdf83d31f8c4922715cd7c563",
+    "pushed_on": "2026-12-26",
+    "bucket": "top_ranked",
+    "title": "Flash ALOHA: Learning Fast and Precise Manipulation"
+  },
+  {
+    "paper_id": "arxiv:2612.32277",
+    "pushed_on": "2026-12-26",
+    "bucket": "top_ranked",
+    "title": "Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO"
+  },
+  {
+    "paper_id": "arxiv:2612.32473",
+    "pushed_on": "2026-12-26",
+    "bucket": "top_ranked",
+    "title": "GLANCE: Gaze-Labeling ANalysis of Clinical Encounters"
+  },
+  {
+    "paper_id": "3c853817af4fe73bf21bae72feecd583f6ea3f93",
+    "pushed_on": "2026-12-26",
+    "bucket": "top_ranked",
+    "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models"
+  },
+  {
+    "paper_id": "899dc0d8959e814da13128e246d1fdbf0be0db77",
+    "pushed_on": "2026-12-26",
+    "bucket": "top_ranked",
+    "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies"
   }
 ]
