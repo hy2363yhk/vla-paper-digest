@@ -5758,5 +5758,35 @@
     "pushed_on": "2026-12-27",
     "bucket": "top_ranked",
     "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+  },
+  {
+    "paper_id": "arxiv:2612.35454",
+    "pushed_on": "2026-12-28",
+    "bucket": "top_ranked",
+    "title": "Martel: A Persistent 3D World Generator"
+  },
+  {
+    "paper_id": "arxiv:2612.41450",
+    "pushed_on": "2026-12-28",
+    "bucket": "top_ranked",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
+  },
+  {
+    "paper_id": "1ac17d55aa90e669a333f6557d2907ce04523be4",
+    "pushed_on": "2026-12-28",
+    "bucket": "top_ranked",
+    "title": "TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection"
+  },
+  {
+    "paper_id": "45af42678c2f4e46e25db3955a7bd729e74e95db",
+    "pushed_on": "2026-12-28",
+    "bucket": "top_ranked",
+    "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior"
+  },
+  {
+    "paper_id": "59a83f2b847544b15743ff5fa6e90eb21af44097",
+    "pushed_on": "2026-12-28",
+    "bucket": "top_ranked",
+    "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models"
   }
 ]
