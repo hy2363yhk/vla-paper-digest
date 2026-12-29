@@ -5788,5 +5788,35 @@
     "pushed_on": "2026-12-28",
     "bucket": "top_ranked",
     "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models"
+  },
+  {
+    "paper_id": "arxiv:2612.43201",
+    "pushed_on": "2026-12-29",
+    "bucket": "top_ranked",
+    "title": "MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving"
+  },
+  {
+    "paper_id": "arxiv:2612.44088",
+    "pushed_on": "2026-12-29",
+    "bucket": "top_ranked",
+    "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence"
+  },
+  {
+    "paper_id": "arxiv:2612.42925",
+    "pushed_on": "2026-12-29",
+    "bucket": "top_ranked",
+    "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors"
+  },
+  {
+    "paper_id": "c6cf7de54e3e9842da16a9ada0a1ff4a5f958f00",
+    "pushed_on": "2026-12-29",
+    "bucket": "top_ranked",
+    "title": "Adapting Vision-Language-Action Models to Unknown Visual Disruptions During Execution"
+  },
+  {
+    "paper_id": "624e1050533d8a1f5109f15cf6c2ffbbfc290fad",
+    "pushed_on": "2026-12-29",
+    "bucket": "top_ranked",
+    "title": "Atomic-WAM: Execution-Grounded Atomic-Motion Reasoning for World Action Models"
   }
 ]
