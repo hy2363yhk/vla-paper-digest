@@ -5818,5 +5818,35 @@
     "pushed_on": "2026-12-29",
     "bucket": "top_ranked",
     "title": "Atomic-WAM: Execution-Grounded Atomic-Motion Reasoning for World Action Models"
+  },
+  {
+    "paper_id": "arxiv:2612.46224",
+    "pushed_on": "2026-12-30",
+    "bucket": "top_ranked",
+    "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications"
+  },
+  {
+    "paper_id": "ca594a98c5cded0fe29f9c8c0b1eb7dce0097607",
+    "pushed_on": "2026-12-30",
+    "bucket": "top_ranked",
+    "title": "$\\Phi$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation"
+  },
+  {
+    "paper_id": "arxiv:2612.42905",
+    "pushed_on": "2026-12-30",
+    "bucket": "top_ranked",
+    "title": "Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving"
+  },
+  {
+    "paper_id": "1ed45c3c1b402cf9af0f4067e94228f8ff1f41ee",
+    "pushed_on": "2026-12-30",
+    "bucket": "top_ranked",
+    "title": "SmoothRL: Online Reinforcement Learning During Asynchronous Execution"
+  },
+  {
+    "paper_id": "e1df110e6e90ee701dc587883abef6d4ff3b84ca",
+    "pushed_on": "2026-12-30",
+    "bucket": "top_ranked",
+    "title": "D-World: An Explicit World-Language-Action Model with Recursive Self-Improvement under Dual Control"
   }
 ]
