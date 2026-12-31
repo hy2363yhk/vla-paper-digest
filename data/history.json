@@ -5848,5 +5848,35 @@
     "pushed_on": "2026-12-30",
     "bucket": "top_ranked",
     "title": "D-World: An Explicit World-Language-Action Model with Recursive Self-Improvement under Dual Control"
+  },
+  {
+    "paper_id": "arxiv:2612.48606",
+    "pushed_on": "2026-12-31",
+    "bucket": "top_ranked",
+    "title": "MEMI: Reverse-Engineering What Robots Should Remember"
+  },
+  {
+    "paper_id": "2243f40bdfa73088bfa10267631be8681bac9b57",
+    "pushed_on": "2026-12-31",
+    "bucket": "top_ranked",
+    "title": "Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution"
+  },
+  {
+    "paper_id": "arxiv:2612.49083",
+    "pushed_on": "2026-12-31",
+    "bucket": "top_ranked",
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation"
+  },
+  {
+    "paper_id": "05b81467d595a198be3627cbd27496e4d99d514b",
+    "pushed_on": "2026-12-31",
+    "bucket": "top_ranked",
+    "title": "Supervised Mixture-of-Experts for Surgical Grasping and Retraction"
+  },
+  {
+    "paper_id": "3f5b4d7b2b5f8e4f0c53dde425a73c6a0a9816a6",
+    "pushed_on": "2026-12-31",
+    "bucket": "top_ranked",
+    "title": "VLA-Rolling: Fewer Denoising Steps, Better Control via Adaptive Action Reuse"
   }
 ]
