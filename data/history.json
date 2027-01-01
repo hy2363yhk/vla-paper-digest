@@ -5878,5 +5878,35 @@
     "pushed_on": "2026-12-31",
     "bucket": "top_ranked",
     "title": "VLA-Rolling: Fewer Denoising Steps, Better Control via Adaptive Action Reuse"
+  },
+  {
+    "paper_id": "476894c07a3cbacf43fbb3ea9533c10be512260a",
+    "pushed_on": "2027-01-01",
+    "bucket": "top_ranked",
+    "title": "Reinforcement Learning for Real-Time Vision-Language-Action Policies"
+  },
+  {
+    "paper_id": "ecb175036f96aa28310deb16bd2805f2fce6f905",
+    "pushed_on": "2027-01-01",
+    "bucket": "top_ranked",
+    "title": "DREAMSTEER: Latent World Models Can Steer VLA Policies During Deployment Without Any Finetuning"
+  },
+  {
+    "paper_id": "9920d7e88d152c35e4a87030307c9c8a2ac3380c",
+    "pushed_on": "2027-01-01",
+    "bucket": "top_ranked",
+    "title": "From 12 to 200 Demonstrations: How ACT, Diffusion Policy, SmolVLA and π0.5 Scale on a Low-Cost Arm"
+  },
+  {
+    "paper_id": "268947e1530cf5bd29563874af2253cd68df1f79",
+    "pushed_on": "2027-01-01",
+    "bucket": "top_ranked",
+    "title": "EXPO-FT: Sample-Efficient Reinforcement Learning Finetuning for Vision-Language-Action Models"
+  },
+  {
+    "paper_id": "8de576b6a0d8f69256cdd0846dfa5e827a6a3eea",
+    "pushed_on": "2027-01-01",
+    "bucket": "top_ranked",
+    "title": "SteerVLA: Steering Vision-Language-Action Models in Long-Tail Driving Scenarios"
   }
 ]
