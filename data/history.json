@@ -5908,5 +5908,35 @@
     "pushed_on": "2027-01-01",
     "bucket": "top_ranked",
     "title": "SteerVLA: Steering Vision-Language-Action Models in Long-Tail Driving Scenarios"
+  },
+  {
+    "paper_id": "71cd72a8838347e4c874d51ff263dea24fa66cbc",
+    "pushed_on": "2027-01-02",
+    "bucket": "top_ranked",
+    "title": "Ora: Real-Time, Long-Context Robot Intelligence"
+  },
+  {
+    "paper_id": "75a0bc825ba79d490c4bbb30cd0e96f2479b59f6",
+    "pushed_on": "2027-01-02",
+    "bucket": "top_ranked",
+    "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data"
+  },
+  {
+    "paper_id": "7a9c74ddfe23647265fa528aecf448da63232460",
+    "pushed_on": "2027-01-02",
+    "bucket": "top_ranked",
+    "title": "Cross-Hand Latent Representation for Vision-Language-Action Models"
+  },
+  {
+    "paper_id": "3e1777263b10cc3771519cf2e404061bf68f1c2e",
+    "pushed_on": "2027-01-02",
+    "bucket": "top_ranked",
+    "title": "MEM: Multi-Scale Embodied Memory for Vision Language Action Models"
+  },
+  {
+    "paper_id": "c4a87d9b2e91c3df2d195f51326fb2c37e2625e2",
+    "pushed_on": "2027-01-02",
+    "bucket": "top_ranked",
+    "title": "From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model"
   }
 ]
